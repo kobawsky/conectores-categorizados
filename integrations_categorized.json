@@ -1,0 +1,1432 @@
+{
+  "integrations": [
+    {
+      "name": "Aerospike",
+      "logo": "https://logo.clearbit.com/aerospike.com",
+      "description": "High‑performance NoSQL key‑value database optimized for low‑latency reads/writes on SSD/flash.",
+      "website": "https://www.aerospike.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Airtable",
+      "logo": "https://logo.clearbit.com/airtable.com",
+      "description": "Low‑code relational database and spreadsheet‑style collaboration platform with automations and integrations.",
+      "website": "https://www.airtable.com",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Altibase",
+      "logo": "https://logo.clearbit.com/altibase.com",
+      "description": "Hybrid in‑memory + disk relational database originating in South Korea; used for mission‑critical OLTP.",
+      "website": "https://altibase.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Amazon Athena",
+      "logo": "https://logo.clearbit.com/amazon.com",
+      "description": "Serverless interactive SQL query service that queries data directly in S3 and other sources.",
+      "website": "https://aws.amazon.com/athena",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Amazon Aurora",
+      "logo": "https://logo.clearbit.com/amazon.com",
+      "description": "Managed MySQL/PostgreSQL‑compatible relational database with read replicas and storage autoscaling.",
+      "website": "https://aws.amazon.com/rds/aurora",
+      "category": "Databases"
+    },
+    {
+      "name": "Amazon Bedrock",
+      "logo": "https://logo.clearbit.com/amazon.com",
+      "description": "AWS managed foundation‑model platform exposing multiple LLMs, agents, and RAG tooling via API.",
+      "website": "https://aws.amazon.com/bedrock",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Amazon DocumentDB",
+      "logo": "https://logo.clearbit.com/amazon.com",
+      "description": "Managed, MongoDB‑compatible document database with horizontal scaling and backups.",
+      "website": "https://aws.amazon.com/documentdb",
+      "category": "Databases"
+    },
+    {
+      "name": "Amazon DynamoDB",
+      "logo": "https://logo.clearbit.com/amazon.com",
+      "description": "Fully managed NoSQL key‑value and document database offering single‑digit‑ms latency and global tables.",
+      "website": "https://aws.amazon.com/dynamodb",
+      "category": "Databases"
+    },
+    {
+      "name": "Amazon Redshift",
+      "logo": "https://logo.clearbit.com/amazon.com",
+      "description": "Cloud data warehouse for large‑scale analytics with RA3/serverless options and Redshift Spectrum.",
+      "website": "https://aws.amazon.com/redshift",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Amazon S3",
+      "logo": "https://logo.clearbit.com/amazon.com",
+      "description": "Durable object storage for data lakes, backups, and content serving; de‑facto standard for data lakes.",
+      "website": "https://aws.amazon.com/s3",
+      "category": "Cloud Storage"
+    },
+    {
+      "name": "Anthropic",
+      "logo": "https://logo.clearbit.com/anthropic.com",
+      "description": "AI company behind Claude models and safety research; provides chat, tools, and embeddings APIs.",
+      "website": "https://www.anthropic.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Apache Cassandra",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "Distributed wide‑column NoSQL database for high availability and write‑heavy workloads.",
+      "website": "https://cassandra.apache.org",
+      "category": "Databases"
+    },
+    {
+      "name": "Apache Derby DB",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "Lightweight, embeddable Java‑based relational database (also known as Apache Derby).",
+      "website": "https://db.apache.org/derby",
+      "category": "Databases"
+    },
+    {
+      "name": "Apache Doris",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "MPP analytic database for real‑time analytics and reporting; MySQL protocol compatible.",
+      "website": "https://doris.apache.org",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Apache Druid",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "Real‑time analytics datastore optimized for sub‑second OLAP on streaming and batch data.",
+      "website": "https://druid.apache.org",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Apache Ignite",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "In‑memory data grid and compute platform with distributed caching and SQL support.",
+      "website": "https://ignite.apache.org",
+      "category": "Databases"
+    },
+    {
+      "name": "Apache Impala",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "Massively parallel SQL engine for Hadoop‑based data lakes; low‑latency queries on Parquet/ORC.",
+      "website": "https://impala.apache.org",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Apache Phoenix",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "SQL layer on top of Apache HBase providing JDBC and secondary indexing for big‑table workloads.",
+      "website": "https://phoenix.apache.org",
+      "category": "Databases"
+    },
+    {
+      "name": "Apache Pinot",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "Real‑time OLAP database for user‑facing analytics and dashboards; integrates tightly with Kafka.",
+      "website": "https://pinot.apache.org",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Apache Solr",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "Enterprise search platform built on Lucene for full‑text search, faceting, and relevancy.",
+      "website": "https://solr.apache.org",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Atlassian Jira",
+      "logo": "https://logo.clearbit.com/atlassian.com",
+      "description": "Issue tracking and project management for software and business teams with workflows and reports.",
+      "website": "https://www.atlassian.com/software/jira",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Auto-Sklearn",
+      "logo": "https://logo.clearbit.com/github.io",
+      "description": "Automated machine learning library that searches pipelines over scikit‑learn estimators.",
+      "website": "https://automl.github.io/auto-sklearn",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "AutoGluon",
+      "logo": "https://logo.clearbit.com/gluon.ai",
+      "description": "Open‑source AutoML toolkit from AWS for tabular, vision, and NLP tasks with strong baselines.",
+      "website": "https://auto.gluon.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "AutoKeras",
+      "logo": "https://logo.clearbit.com/autokeras.com",
+      "description": "Keras‑based AutoML system for neural architecture search on images, text, and structured data.",
+      "website": "https://autokeras.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Azure Blob Storage",
+      "logo": "https://logo.clearbit.com/microsoft.com",
+      "description": "Microsoft's scalable object storage for data lakes, backups, and static content.",
+      "website": "https://azure.microsoft.com/products/storage/blobs",
+      "category": "Cloud Storage"
+    },
+    {
+      "name": "Binance",
+      "logo": "https://logo.clearbit.com/binance.com",
+      "description": "Global cryptocurrency exchange offering spot, derivatives, and developer APIs.",
+      "website": "https://www.binance.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Box",
+      "logo": "https://logo.clearbit.com/box.com",
+      "description": "Enterprise content management and collaboration with governance and e‑sign.",
+      "website": "https://www.box.com",
+      "category": "Cloud Storage"
+    },
+    {
+      "name": "ChromaDB",
+      "logo": "https://logo.clearbit.com/chromadb.com",
+      "description": "Open‑source vector database for embeddings, RAG, and semantic search.",
+      "website": "https://www.chromadb.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "CKAN",
+      "logo": "https://logo.clearbit.com/ckan.org",
+      "description": "Open‑source data portal for publishing and discovering datasets (often used by governments).",
+      "website": "https://ckan.org",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "ClickHouse",
+      "logo": "https://logo.clearbit.com/clickhouse.com",
+      "description": "High‑performance columnar OLAP database for analytics with SQL and vector functions.",
+      "website": "https://clickhouse.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Clipdrop",
+      "logo": "https://logo.clearbit.com/clipdrop.co",
+      "description": "Image creation/editing tools (background removal, upscale, relight) powered by generative models.",
+      "website": "https://clipdrop.co",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "CockroachDB",
+      "logo": "https://logo.clearbit.com/cockroachlabs.com",
+      "description": "Resilient, distributed SQL database with PostgreSQL wire‑compatibility and strong consistency.",
+      "website": "https://www.cockroachlabs.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Cohere",
+      "logo": "https://logo.clearbit.com/cohere.com",
+      "description": "LLM company offering text generation, rerankers, and embedding APIs for enterprise use.",
+      "website": "https://cohere.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Coinbase",
+      "logo": "https://logo.clearbit.com/coinbase.com",
+      "description": "Cryptocurrency exchange and developer platform with custody and commerce solutions.",
+      "website": "https://www.coinbase.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Confluence",
+      "logo": "https://logo.clearbit.com/atlassian.com",
+      "description": "Team workspace/wiki for documentation with rich editing, permissions, and integrations.",
+      "website": "https://www.atlassian.com/software/confluence",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Couchbase",
+      "logo": "https://logo.clearbit.com/couchbase.com",
+      "description": "Distributed document + key‑value database with N1QL (SQL‑like) and mobile sync.",
+      "website": "https://www.couchbase.com",
+      "category": "Databases"
+    },
+    {
+      "name": "CouchbaseVector",
+      "logo": "https://logo.clearbit.com/couchbase.com",
+      "description": "Vector search feature set in Couchbase (Capella/Server) for semantic search and RAG.",
+      "website": "https://www.couchbase.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "CrateDB",
+      "logo": "https://logo.clearbit.com/cratedb.com",
+      "description": "Distributed SQL database built on Elastic/Lucene; popular for time‑series/IoT analytics.",
+      "website": "https://www.cratedb.com",
+      "category": "Databases"
+    },
+    {
+      "name": "D0lt",
+      "logo": "https://logo.clearbit.com/dolthub.com",
+      "description": "Assumed 'Dolt': SQL database with Git‑style versioning for data (branch, diff, merge).",
+      "website": "https://www.dolthub.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Databend",
+      "logo": "https://logo.clearbit.com/databend.com",
+      "description": "Cloud‑native, vectorized data warehouse (Datafuse Labs) with lakehouse features.",
+      "website": "https://www.databend.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Databricks",
+      "logo": "https://logo.clearbit.com/databricks.com",
+      "description": "Lakehouse platform unifying data engineering, analytics, and AI on Delta Lake.",
+      "website": "https://www.databricks.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Datastax Astra DB",
+      "logo": "https://logo.clearbit.com/datastax.com",
+      "description": "DataStax's serverless, Cassandra‑compatible NoSQL database with vector search.",
+      "website": "https://www.datastax.com/products/datastax-astra-db",
+      "category": "Databases"
+    },
+    {
+      "name": "Discord",
+      "logo": "https://logo.clearbit.com/discord.com",
+      "description": "Community chat/voice/video platform with bots and rich integrations.",
+      "website": "https://discord.com",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "DockerHub",
+      "logo": "https://logo.clearbit.com/docker.com",
+      "description": "Registry for container images with automated builds, scanning, and distribution.",
+      "website": "https://hub.docker.com",
+      "category": "Development & DevOps"
+    },
+    {
+      "name": "Dremio",
+      "logo": "https://logo.clearbit.com/dremio.com",
+      "description": "SQL engine and lakehouse platform with semantic layer and reflections for query acceleration.",
+      "website": "https://www.dremio.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Dropbox",
+      "logo": "https://logo.clearbit.com/dropbox.com",
+      "description": "Cloud file storage and collaboration with sync, sharing, and Paper/DocSend add‑ons.",
+      "website": "https://www.dropbox.com",
+      "category": "Cloud Storage"
+    },
+    {
+      "name": "DSPy",
+      "logo": "https://logo.clearbit.com/dspy.ai",
+      "description": "Framework for programming LLMs via declarative modules, optimizers, and pipelines.",
+      "website": "https://dspy.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "DuckDB",
+      "logo": "https://logo.clearbit.com/duckdb.org",
+      "description": "In‑process columnar OLAP database great for analytics on local files and Parquet.",
+      "website": "https://duckdb.org",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "EdgelessDB",
+      "logo": "https://logo.clearbit.com/edgeless.systems",
+      "description": "MySQL‑compatible SQL database that runs inside confidential‑computing enclaves (e.g., Intel SGX).",
+      "website": "https://www.edgeless.systems/edgelessdb",
+      "category": "Databases"
+    },
+    {
+      "name": "Elasticsearch",
+      "logo": "https://logo.clearbit.com/elastic.co",
+      "description": "Search and analytics engine for full‑text search, log analytics, and vector search.",
+      "website": "https://www.elastic.co/elasticsearch",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Empress Embedded",
+      "logo": "https://logo.clearbit.com/empress.com",
+      "description": "Proprietary embedded relational database for resource‑constrained systems.",
+      "website": "https://www.empress.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Eventbrite",
+      "logo": "https://logo.clearbit.com/eventbrite.com",
+      "description": "Event management and ticketing platform with organizer tools and attendee marketplace.",
+      "website": "https://www.eventbrite.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "EventStoreDB",
+      "logo": "https://logo.clearbit.com/eventstore.com",
+      "description": "Database optimized for event sourcing and CQRS using an append‑only event log.",
+      "website": "https://www.eventstore.com",
+      "category": "Databases"
+    },
+    {
+      "name": "FaunaDB",
+      "logo": "https://logo.clearbit.com/fauna.com",
+      "description": "Serverless document/relational database with a strongly consistent, global architecture.",
+      "website": "https://fauna.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Financial_Modeling_Prep",
+      "logo": "https://logo.clearbit.com/financialmodelingprep.com",
+      "description": "Financial Modeling Prep API for equities, fundamentals, and market data.",
+      "website": "https://financialmodelingprep.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Firebird",
+      "logo": "https://logo.clearbit.com/firebirdsql.org",
+      "description": "Open‑source relational database derived from InterBase; small footprint.",
+      "website": "https://firebirdsql.org",
+      "category": "Databases"
+    },
+    {
+      "name": "FLAML",
+      "logo": "https://logo.clearbit.com/github.io",
+      "description": "Fast Lightweight AutoML library from Microsoft for efficient model/HP search.",
+      "website": "https://microsoft.github.io/FLAML",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Frappe",
+      "logo": "https://logo.clearbit.com/frappeframework.com",
+      "description": "Python/JS low‑code web framework (powering ERPNext) for rapid app/ERP development.",
+      "website": "https://frappeframework.com",
+      "category": "Development & DevOps"
+    },
+    {
+      "name": "GitHub",
+      "logo": "https://logo.clearbit.com/github.com",
+      "description": "Code hosting and DevOps platform with pull requests, Actions, and packages.",
+      "website": "https://github.com",
+      "category": "Development & DevOps"
+    },
+    {
+      "name": "GitLab",
+      "logo": "https://logo.clearbit.com/gitlab.com",
+      "description": "DevOps lifecycle platform with SCM, CI/CD, and security scanning.",
+      "website": "https://about.gitlab.com",
+      "category": "Development & DevOps"
+    },
+    {
+      "name": "Gmail",
+      "logo": "https://logo.clearbit.com/gmail.com",
+      "description": "Google's email service with enterprise features via Google Workspace.",
+      "website": "https://www.gmail.com",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Gong",
+      "logo": "https://logo.clearbit.com/gong.io",
+      "description": "Revenue intelligence platform analyzing calls/emails to coach reps and forecast pipelines.",
+      "website": "https://www.gong.io",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "Google Analytics",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "GA4 web and app analytics for traffic, engagement, attribution, and audiences.",
+      "website": "https://marketingplatform.google.com/analytics",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Google BigQuery",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Serverless, highly scalable cloud data warehouse with SQL and ML integrations.",
+      "website": "https://cloud.google.com/bigquery",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Google Books",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "APIs and data for books metadata, search, and previews.",
+      "website": "https://developers.google.com/books",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Google Calendar",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Calendar and scheduling service with APIs and integrations.",
+      "website": "https://calendar.google.com",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Google Cloud Spanner",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Globally distributed relational database with strong consistency and horizontal scale.",
+      "website": "https://cloud.google.com/spanner",
+      "category": "Databases"
+    },
+    {
+      "name": "Google Cloud SQL",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Managed MySQL/PostgreSQL/SQL Server instances on Google Cloud.",
+      "website": "https://cloud.google.com/sql",
+      "category": "Databases"
+    },
+    {
+      "name": "Google Cloud Storage",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Google Cloud's object storage for data lakes, backups, and content serving.",
+      "website": "https://cloud.google.com/storage",
+      "category": "Cloud Storage"
+    },
+    {
+      "name": "Google Content Shopping",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Content API for Shopping to manage Google Merchant Center product data.",
+      "website": "https://developers.google.com/shopping-content",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Google Fit",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Health and fitness data platform/APIs for apps and wearables.",
+      "website": "https://developers.google.com/fit",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Google Gemini",
+      "logo": "https://logo.clearbit.com/google.dev",
+      "description": "Google's family of multimodal LLMs exposed via Gemini API and Vertex AI.",
+      "website": "https://ai.google.dev",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Google PaLM",
+      "logo": "https://logo.clearbit.com/google.dev",
+      "description": "Legacy Google LLMs/PaLM API (now superseded by Gemini/Vertex AI).",
+      "website": "https://ai.google.dev",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Google Search",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Web search engine and programmable search APIs for information retrieval.",
+      "website": "https://www.google.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Google Sheets",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Cloud spreadsheet for data entry, analysis, and lightweight apps (Apps Script).",
+      "website": "https://www.google.com/sheets/about",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Google Vertex AI",
+      "logo": "https://logo.clearbit.com/google.com",
+      "description": "Managed AI/ML platform on GCP for training, tuning, and deploying models; includes Gemini.",
+      "website": "https://cloud.google.com/vertex-ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "GreptimeDB",
+      "logo": "https://logo.clearbit.com/greptime.com",
+      "description": "Open‑source time‑series database optimized for observability and metrics.",
+      "website": "https://greptime.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Groq",
+      "logo": "https://logo.clearbit.com/groq.com",
+      "description": "LLM inference hardware (LPU) and GroqCloud for ultra‑low‑latency model serving.",
+      "website": "https://groq.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Hacker News",
+      "logo": "https://logo.clearbit.com/ycombinator.com",
+      "description": "Tech/startup news community and API for articles and comments.",
+      "website": "https://news.ycombinator.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Hive",
+      "logo": "https://logo.clearbit.com/apache.org",
+      "description": "Data warehouse and SQL engine for the Hadoop ecosystem; batch analytics.",
+      "website": "https://hive.apache.org",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Hubspot",
+      "logo": "https://logo.clearbit.com/hubspot.com",
+      "description": "CRM platform for marketing, sales, service, and content management.",
+      "website": "https://www.hubspot.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "Hugging Face",
+      "logo": "https://logo.clearbit.com/huggingface.co",
+      "description": "Hub for models, datasets, and spaces with strong OSS ecosystem.",
+      "website": "https://huggingface.co",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Hugging Face API",
+      "logo": "https://logo.clearbit.com/huggingface.co",
+      "description": "Inference and hosting APIs (Inference Endpoints/Serverless) for OSS and proprietary models.",
+      "website": "https://huggingface.co/inference-endpoints",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "HyperSQLDB",
+      "logo": "https://logo.clearbit.com/hsqldb.org",
+      "description": "Java‑based in‑memory relational database (HSQLDB) for embedding and testing.",
+      "website": "http://hsqldb.org",
+      "category": "Databases"
+    },
+    {
+      "name": "IBM Cloud Object Storage",
+      "logo": "https://logo.clearbit.com/ibm.com",
+      "description": "IBM's scalable object storage compatible with S3 APIs and archival tiers.",
+      "website": "https://www.ibm.com/cloud/object-storage",
+      "category": "Cloud Storage"
+    },
+    {
+      "name": "IBM DB2",
+      "logo": "https://logo.clearbit.com/ibm.com",
+      "description": "Enterprise relational database for OLTP/OLAP with strong security and tooling.",
+      "website": "https://www.ibm.com/products/db2-database",
+      "category": "Databases"
+    },
+    {
+      "name": "IBM Informix",
+      "logo": "https://logo.clearbit.com/ibm.com",
+      "description": "Relational database known for embedded/edge deployments and time‑series features.",
+      "website": "https://www.ibm.com/products/informix",
+      "category": "Databases"
+    },
+    {
+      "name": "InfluxDB",
+      "logo": "https://logo.clearbit.com/influxdata.com",
+      "description": "Purpose‑built time‑series database for metrics, events, and IoT.",
+      "website": "https://www.influxdata.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Ingres",
+      "logo": "https://logo.clearbit.com/actian.com",
+      "description": "Relational database (Actian Ingres) used in legacy enterprise applications.",
+      "website": "https://www.actian.com/products/ingres/",
+      "category": "Databases"
+    },
+    {
+      "name": "Instatus",
+      "logo": "https://logo.clearbit.com/instatus.com",
+      "description": "Hosted status pages and incident communication with custom domains and integrations.",
+      "website": "https://instatus.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "Intercom",
+      "logo": "https://logo.clearbit.com/intercom.com",
+      "description": "Customer messaging platform for support, marketing, and product communications.",
+      "website": "https://www.intercom.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "Kinetica",
+      "logo": "https://logo.clearbit.com/kinetica.com",
+      "description": "GPU‑accelerated analytics/database for geospatial and real‑time use cases.",
+      "website": "https://www.kinetica.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "LanceDB",
+      "logo": "https://logo.clearbit.com/lancedb.com",
+      "description": "Open‑source vector database built on the Lance columnar format.",
+      "website": "https://lancedb.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "LangChain",
+      "logo": "https://logo.clearbit.com/langchain.com",
+      "description": "Framework to build LLM apps (RAG, agents) with chains, tools, and integrations.",
+      "website": "https://www.langchain.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "LangChain Embedding",
+      "logo": "https://logo.clearbit.com/langchain.com",
+      "description": "Embeddings integrations/utilities within LangChain to generate and use vector representations.",
+      "website": "https://www.langchain.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Leonardo AI",
+      "logo": "https://logo.clearbit.com/leonardo.ai",
+      "description": "Generative image platform for creating/editing assets via web UI and APIs.",
+      "website": "https://leonardo.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "LibSQL",
+      "logo": "https://logo.clearbit.com/libsql.org",
+      "description": "Networked/replicated fork of SQLite (used by Turso) for edge/serverless use cases.",
+      "website": "https://libsql.org",
+      "category": "Databases"
+    },
+    {
+      "name": "Lightdash",
+      "logo": "https://logo.clearbit.com/lightdash.com",
+      "description": "Open‑source BI layer for dbt with metrics, dashboards, and governance.",
+      "website": "https://www.lightdash.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "LightFM-Recommender",
+      "logo": "https://logo.clearbit.com/github.com",
+      "description": "Python library for hybrid (content + collaborative) recommendation using factorization.",
+      "website": "https://github.com/lyst/lightfm",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Lightwood",
+      "logo": "https://logo.clearbit.com/mindsdb.com",
+      "description": "AutoML library (from MindsDB) that builds ML pipelines from simple configs.",
+      "website": "https://www.mindsdb.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Lindorm",
+      "logo": "https://logo.clearbit.com/alibabacloud.com",
+      "description": "Alibaba Cloud multi‑model database (wide‑column, time‑series, search, and more).",
+      "website": "https://www.alibabacloud.com/product/lindorm",
+      "category": "Databases"
+    },
+    {
+      "name": "LiteLLM",
+      "logo": "https://logo.clearbit.com/litellm.ai",
+      "description": "Open‑source proxy to call many LLM providers with a single unified API and observability.",
+      "website": "https://litellm.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "LlamaIndex",
+      "logo": "https://logo.clearbit.com/llamaindex.ai",
+      "description": "Framework for retrieval‑augmented generation (indexing, routing, tools, agents).",
+      "website": "https://www.llamaindex.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Ludwig",
+      "logo": "https://logo.clearbit.com/ludwig.ai",
+      "description": "Low‑code AutoML framework from Uber for building deep learning models via YAML configs.",
+      "website": "https://ludwig.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Luma",
+      "logo": "https://logo.clearbit.com/luma.ai",
+      "description": "Luma AI's creative suite, including Dream Machine for text‑to‑video generation.",
+      "website": "https://luma.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "MariaDB",
+      "logo": "https://logo.clearbit.com/mariadb.com",
+      "description": "Community‑driven fork of MySQL with enterprise features and compatibility.",
+      "website": "https://mariadb.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Materialize",
+      "logo": "https://logo.clearbit.com/materialize.com",
+      "description": "Streaming database that maintains incremental materialized views over data streams.",
+      "website": "https://materialize.com",
+      "category": "Databases"
+    },
+    {
+      "name": "MatrixOne",
+      "logo": "https://logo.clearbit.com/matrixorigin.io",
+      "description": "Cloud‑native distributed relational database (HTAP) by MatrixOrigin.",
+      "website": "https://www.matrixorigin.io",
+      "category": "Databases"
+    },
+    {
+      "name": "MediaWiki",
+      "logo": "https://logo.clearbit.com/mediawiki.org",
+      "description": "Open‑source wiki platform (powers Wikipedia) with extensible plugins and templates.",
+      "website": "https://www.mediawiki.org",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Mendeley",
+      "logo": "https://logo.clearbit.com/mendeley.com",
+      "description": "Reference manager and academic collaboration network by Elsevier.",
+      "website": "https://www.mendeley.com",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Merlion",
+      "logo": "https://logo.clearbit.com/github.com",
+      "description": "Open‑source time‑series library (Salesforce) for forecasting and anomaly detection.",
+      "website": "https://github.com/salesforce/Merlion",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Microsoft Access",
+      "logo": "https://logo.clearbit.com/microsoft.com",
+      "description": "Desktop relational database bundled with Microsoft 365 for small apps and reporting.",
+      "website": "https://www.microsoft.com/microsoft-365/access",
+      "category": "Databases"
+    },
+    {
+      "name": "Microsoft One Drive",
+      "logo": "https://logo.clearbit.com/microsoft.com",
+      "description": "Cloud file storage and sync (OneDrive) with personal and business plans.",
+      "website": "https://www.microsoft.com/microsoft-365/onedrive",
+      "category": "Cloud Storage"
+    },
+    {
+      "name": "Microsoft Sharepoint",
+      "logo": "https://logo.clearbit.com/microsoft.com",
+      "description": "Enterprise content and document management with intranet capabilities.",
+      "website": "https://www.microsoft.com/microsoft-365/sharepoint",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Microsoft SQL Server",
+      "logo": "https://logo.clearbit.com/microsoft.com",
+      "description": "Enterprise relational database with BI/ML services and strong tooling.",
+      "website": "https://www.microsoft.com/sql-server",
+      "category": "Databases"
+    },
+    {
+      "name": "Microsoft Teams",
+      "logo": "https://logo.clearbit.com/microsoft.com",
+      "description": "Business chat, meetings, telephony, and collaboration workspace.",
+      "website": "https://www.microsoft.com/microsoft-teams",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Milvus",
+      "logo": "https://logo.clearbit.com/milvus.io",
+      "description": "High‑performance vector database supporting billion‑scale similarity search.",
+      "website": "https://milvus.io",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "MLFlow",
+      "logo": "https://logo.clearbit.com/mlflow.org",
+      "description": "Open‑source MLOps platform for experiment tracking, models, and deployments.",
+      "website": "https://mlflow.org",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "MonetDB",
+      "logo": "https://logo.clearbit.com/monetdb.org",
+      "description": "Open‑source column‑store database optimized for analytics.",
+      "website": "https://www.monetdb.org",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "MongoDB",
+      "logo": "https://logo.clearbit.com/mongodb.com",
+      "description": "Popular document database with aggregation framework and Atlas managed service.",
+      "website": "https://www.mongodb.com",
+      "category": "Databases"
+    },
+    {
+      "name": "MonkeyLearn",
+      "logo": "https://logo.clearbit.com/monkeylearn.com",
+      "description": "No‑code text analytics (classification, sentiment, extraction) via UI and APIs.",
+      "website": "https://monkeylearn.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "MySQL",
+      "logo": "https://logo.clearbit.com/mysql.com",
+      "description": "Widely used open‑source relational database for OLTP with rich ecosystem.",
+      "website": "https://www.mysql.com",
+      "category": "Databases"
+    },
+    {
+      "name": "NeuralForecast",
+      "logo": "https://logo.clearbit.com/github.com",
+      "description": "Nixtla's neural time‑series forecasting library for deep learning models.",
+      "website": "https://github.com/Nixtla/neuralforecast",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "News API",
+      "logo": "https://logo.clearbit.com/newsapi.org",
+      "description": "Aggregated news headlines and article metadata via REST for many sources.",
+      "website": "https://newsapi.org",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Notion",
+      "logo": "https://logo.clearbit.com/notion.so",
+      "description": "All‑in‑one workspace for docs, wikis, tasks, and lightweight databases.",
+      "website": "https://www.notion.so",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "NPM",
+      "logo": "https://logo.clearbit.com/npmjs.com",
+      "description": "JavaScript package registry and CLI for publishing and consuming npm packages.",
+      "website": "https://www.npmjs.com",
+      "category": "Development & DevOps"
+    },
+    {
+      "name": "NuoDB",
+      "logo": "https://logo.clearbit.com/nuodb.com",
+      "description": "Distributed SQL database with elastic scale and ACID guarantees.",
+      "website": "https://www.nuodb.com",
+      "category": "Databases"
+    },
+    {
+      "name": "OceanBase",
+      "logo": "https://logo.clearbit.com/oceanbase.com",
+      "description": "Distributed relational database (MySQL‑compatible) built for high availability at massive scale.",
+      "website": "https://www.oceanbase.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Oil Price API",
+      "logo": "https://logo.clearbit.com/oilpriceapi.com",
+      "description": "APIs for real‑time and historical crude oil and fuel pricing data.",
+      "website": "https://oilpriceapi.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Ollama",
+      "logo": "https://logo.clearbit.com/ollama.com",
+      "description": "Local LLM runner/downloader for Mac/Linux/Windows with simple model management.",
+      "website": "https://ollama.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "OpenAI",
+      "logo": "https://logo.clearbit.com/openai.com",
+      "description": "AI company behind GPT models and tools (Chat Completions, Assistants, embeddings, and more).",
+      "website": "https://openai.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "OpenBB",
+      "logo": "https://logo.clearbit.com/openbb.co",
+      "description": "Open‑source investment research toolkit/terminal and APIs.",
+      "website": "https://openbb.co",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "openGauss",
+      "logo": "https://logo.clearbit.com/opengauss.org",
+      "description": "Open‑source enterprise relational database based on PostgreSQL (Huawei).",
+      "website": "https://opengauss.org",
+      "category": "Databases"
+    },
+    {
+      "name": "OpenStreetMap",
+      "logo": "https://logo.clearbit.com/openstreetmap.org",
+      "description": "Open geographic data crowdsourced by a global community; freely licensed.",
+      "website": "https://www.openstreetmap.org",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Oracle",
+      "logo": "https://logo.clearbit.com/oracle.com",
+      "description": "Enterprise‑grade relational database and ecosystem of tools and appliances.",
+      "website": "https://www.oracle.com/database",
+      "category": "Databases"
+    },
+    {
+      "name": "OrioleDB",
+      "logo": "https://logo.clearbit.com/orioledb.com",
+      "description": "Next‑gen storage engine/extension bringing multi‑version concurrency and performance to PostgreSQL.",
+      "website": "https://orioledb.com",
+      "category": "Databases"
+    },
+    {
+      "name": "PayPal",
+      "logo": "https://logo.clearbit.com/paypal.com",
+      "description": "Payments platform for online checkout, payouts, and marketplaces.",
+      "website": "https://www.paypal.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "PGVector",
+      "logo": "https://logo.clearbit.com/pgvector.org",
+      "description": "PostgreSQL extension for vector embeddings and similarity search (cosine/L2/IP).",
+      "website": "https://pgvector.org",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Pinecone",
+      "logo": "https://logo.clearbit.com/pinecone.io",
+      "description": "Managed vector database service for similarity search and RAG at scale.",
+      "website": "https://www.pinecone.io",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Pirate Weather",
+      "logo": "https://logo.clearbit.com/pirateweather.net",
+      "description": "Weather data API offering forecasts and historical data (Dark Sky‑style).",
+      "website": "https://pirateweather.net",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Plaid",
+      "logo": "https://logo.clearbit.com/plaid.com",
+      "description": "Bank connectivity and financial data aggregation APIs for fintech apps.",
+      "website": "https://plaid.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "PlanetScale",
+      "logo": "https://logo.clearbit.com/planetscale.com",
+      "description": "Serverless MySQL platform built on Vitess with branching and non‑blocking schema changes.",
+      "website": "https://planetscale.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Portkey",
+      "logo": "https://logo.clearbit.com/portkey.ai",
+      "description": "LLM gateway/observability platform (rate‑limits, retries, evals, routing) for AI apps.",
+      "website": "https://portkey.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "PostgreSQL",
+      "logo": "https://logo.clearbit.com/postgresql.org",
+      "description": "Advanced open‑source relational database with strong SQL and extension ecosystem.",
+      "website": "https://www.postgresql.org",
+      "category": "Databases"
+    },
+    {
+      "name": "PyCaret",
+      "logo": "https://logo.clearbit.com/pycaret.org",
+      "description": "Low‑code machine learning library to compare models and deploy quickly.",
+      "website": "https://pycaret.org",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "PyPI",
+      "logo": "https://logo.clearbit.com/pypi.org",
+      "description": "Python Package Index—registry for publishing and installing Python packages.",
+      "website": "https://pypi.org",
+      "category": "Development & DevOps"
+    },
+    {
+      "name": "Qdrant",
+      "logo": "https://logo.clearbit.com/qdrant.tech",
+      "description": "Open‑source vector database focused on performance, filters, and production ops.",
+      "website": "https://qdrant.tech",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "QuestDB",
+      "logo": "https://logo.clearbit.com/questdb.io",
+      "description": "High‑performance time‑series database with ANSI SQL and ingestion over Influx/ILP/CSV.",
+      "website": "https://questdb.io",
+      "category": "Databases"
+    },
+    {
+      "name": "QuickBooks",
+      "logo": "https://logo.clearbit.com/intuit.com",
+      "description": "Accounting and bookkeeping software (Online/Desktop) for invoicing, payroll, and reporting.",
+      "website": "https://quickbooks.intuit.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "Ray Serve",
+      "logo": "https://logo.clearbit.com/ray.io",
+      "description": "Production model serving on Ray for scalable, low‑latency inference and Python services.",
+      "website": "https://docs.ray.io/en/latest/serve",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Reddit",
+      "logo": "https://logo.clearbit.com/reddit.com",
+      "description": "Social discussion platform with communities (subreddits) and developer API.",
+      "website": "https://www.reddit.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Replicate",
+      "logo": "https://logo.clearbit.com/replicate.com",
+      "description": "Model hosting marketplace and API to run open‑source and proprietary models on demand.",
+      "website": "https://replicate.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Rocket Chat",
+      "logo": "https://logo.clearbit.com/rocket.chat",
+      "description": "Open‑source team chat platform deployable on‑prem or cloud (a.k.a. Rocket.Chat).",
+      "website": "https://www.rocket.chat",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Rockset",
+      "logo": "https://logo.clearbit.com/rockset.com",
+      "description": "Real‑time analytics database with SQL on streaming and batch data; sub‑second queries.",
+      "website": "https://rockset.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Salesforce",
+      "logo": "https://logo.clearbit.com/salesforce.com",
+      "description": "CRM and customer platform spanning sales, service, marketing, data, and AI.",
+      "website": "https://www.salesforce.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "SAP ERP",
+      "logo": "https://logo.clearbit.com/sap.com",
+      "description": "Integrated enterprise resource planning suite across finance, supply chain, HR, and more.",
+      "website": "https://www.sap.com/products/erp.html",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "SAP HANA",
+      "logo": "https://logo.clearbit.com/sap.com",
+      "description": "In‑memory columnar database and application platform for real‑time analytics and OLTP.",
+      "website": "https://www.sap.com/products/technology-platform/hana.html",
+      "category": "Databases"
+    },
+    {
+      "name": "SAP MaxDB",
+      "logo": "https://logo.clearbit.com/sap.com",
+      "description": "Relational database from SAP for enterprise applications.",
+      "website": "https://www.sap.com/products/technology-platform/maxdb.html",
+      "category": "Databases"
+    },
+    {
+      "name": "SAP SQL Anywhere",
+      "logo": "https://logo.clearbit.com/sap.com",
+      "description": "Embedded/mobile relational database (formerly Sybase SQL Anywhere).",
+      "website": "https://www.sap.com/products/technology-platform/sql-anywhere.html",
+      "category": "Databases"
+    },
+    {
+      "name": "ScyllaDB",
+      "logo": "https://logo.clearbit.com/scylladb.com",
+      "description": "Drop‑in, high‑performance Cassandra‑compatible NoSQL database written in C++/Seastar.",
+      "website": "https://www.scylladb.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Sendinblue",
+      "logo": "https://logo.clearbit.com/brevo.com",
+      "description": "All‑in‑one marketing platform rebranded as Brevo in 2023 (email, SMS, CRM).",
+      "website": "https://www.brevo.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "Sentence Transformers",
+      "logo": "https://logo.clearbit.com/sbert.net",
+      "description": "Python library for producing sentence/embedding vectors (e.g., SBERT family).",
+      "website": "https://www.sbert.net",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Serpstack",
+      "logo": "https://logo.clearbit.com/serpstack.com",
+      "description": "Real‑time Google Search results scraping API (SERP data).",
+      "website": "https://serpstack.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Shopify",
+      "logo": "https://logo.clearbit.com/shopify.com",
+      "description": "E‑commerce platform for online stores, payments, and fulfillment with rich app ecosystem.",
+      "website": "https://www.shopify.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "SingleStore",
+      "logo": "https://logo.clearbit.com/singlestore.com",
+      "description": "Distributed SQL database (formerly MemSQL) for real‑time analytics and transactions.",
+      "website": "https://www.singlestore.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Slack",
+      "logo": "https://logo.clearbit.com/slack.com",
+      "description": "Team messaging, channels, and workflow automation with extensive integrations.",
+      "website": "https://slack.com",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Snowflake",
+      "logo": "https://logo.clearbit.com/snowflake.com",
+      "description": "Cloud data platform for warehousing, data sharing, and Snowpark for AI/ML.",
+      "website": "https://www.snowflake.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Solace",
+      "logo": "https://logo.clearbit.com/solace.com",
+      "description": "Enterprise event streaming and PubSub+ messaging for hybrid and IoT architectures.",
+      "website": "https://solace.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "spaCy",
+      "logo": "https://logo.clearbit.com/spacy.io",
+      "description": "Industrial‑strength NLP library for tokenization, tagging, NER, and pipelines.",
+      "website": "https://spacy.io",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "SQLite",
+      "logo": "https://logo.clearbit.com/sqlite.org",
+      "description": "Lightweight, embedded SQL database used on edge/devices and apps.",
+      "website": "https://www.sqlite.org",
+      "category": "Databases"
+    },
+    {
+      "name": "SQreamDB",
+      "logo": "https://logo.clearbit.com/sqream.com",
+      "description": "GPU‑accelerated analytic data warehouse for large‑scale SQL workloads.",
+      "website": "https://sqream.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Stability AI",
+      "logo": "https://logo.clearbit.com/stability.ai",
+      "description": "Company behind Stable Diffusion and other generative models; APIs and SDKs available.",
+      "website": "https://stability.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "StarRocks",
+      "logo": "https://logo.clearbit.com/starrocks.io",
+      "description": "MPP analytic database for sub‑second queries and real‑time ETL.",
+      "website": "https://www.starrocks.io",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "StatsForecast",
+      "logo": "https://logo.clearbit.com/github.com",
+      "description": "Nixtla's high‑performance classical/statistical time‑series forecasting library.",
+      "website": "https://github.com/Nixtla/statsforecast",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Strapi",
+      "logo": "https://logo.clearbit.com/strapi.io",
+      "description": "Open‑source headless CMS for content APIs with admin UI and plugins.",
+      "website": "https://strapi.io",
+      "category": "Development & DevOps"
+    },
+    {
+      "name": "Strava",
+      "logo": "https://logo.clearbit.com/strava.com",
+      "description": "Fitness tracking social network and developer API for activity data.",
+      "website": "https://www.strava.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Stripe",
+      "logo": "https://logo.clearbit.com/stripe.com",
+      "description": "Developer‑first payments platform for online payments, billing, and Connect.",
+      "website": "https://stripe.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "Supabase",
+      "logo": "https://logo.clearbit.com/supabase.com",
+      "description": "Open‑source backend‑as‑a‑service built on PostgreSQL with auth, storage, and functions.",
+      "website": "https://supabase.com",
+      "category": "Databases"
+    },
+    {
+      "name": "SurrealDB",
+      "logo": "https://logo.clearbit.com/surrealdb.com",
+      "description": "Multi‑model (document/graph) database with SQL‑like query language and real‑time sync.",
+      "website": "https://surrealdb.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Symbl",
+      "logo": "https://logo.clearbit.com/symbl.ai",
+      "description": "Conversation intelligence APIs (speech‑to‑insights) for calls, meetings, and contact centers.",
+      "website": "https://symbl.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "TDEngine",
+      "logo": "https://logo.clearbit.com/tdengine.com",
+      "description": "Time‑series database optimized for metrics and IoT with SQL and compression.",
+      "website": "https://www.tdengine.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Teradata",
+      "logo": "https://logo.clearbit.com/teradata.com",
+      "description": "Enterprise data warehouse platform for large‑scale analytics and workloads.",
+      "website": "https://www.teradata.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "TiDB",
+      "logo": "https://logo.clearbit.com/pingcap.com",
+      "description": "MySQL‑compatible distributed HTAP database by PingCAP for OLTP + analytics.",
+      "website": "https://www.pingcap.com/tidb",
+      "category": "Databases"
+    },
+    {
+      "name": "TimeGPT",
+      "logo": "https://logo.clearbit.com/nixtla.io",
+      "description": "Nixtla's foundation model and API for time‑series forecasting and anomaly detection.",
+      "website": "https://nixtla.io",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "TimescaleDB",
+      "logo": "https://logo.clearbit.com/timescale.com",
+      "description": "PostgreSQL extension for time‑series with hypertables and continuous aggregates.",
+      "website": "https://www.timescale.com",
+      "category": "Databases"
+    },
+    {
+      "name": "TogetherAI",
+      "logo": "https://logo.clearbit.com/together.ai",
+      "description": "Model API provider hosting open and proprietary models with inference endpoints and training.",
+      "website": "https://www.together.ai",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "TPOT",
+      "logo": "https://logo.clearbit.com/github.io",
+      "description": "AutoML library using genetic programming to optimize ML pipelines.",
+      "website": "https://epistasislab.github.io/tpot",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Trino",
+      "logo": "https://logo.clearbit.com/trino.io",
+      "description": "Distributed SQL query engine (ex‑PrestoSQL) for federated analytics across many sources.",
+      "website": "https://trino.io",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "TripAdvisor",
+      "logo": "https://logo.clearbit.com/tripadvisor.com",
+      "description": "Travel reviews and ratings site with APIs for content/booking integrations.",
+      "website": "https://www.tripadvisor.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Twelve Labs",
+      "logo": "https://logo.clearbit.com/twelvelabs.io",
+      "description": "Video understanding and search API for semantic video queries and embeddings.",
+      "website": "https://www.twelvelabs.io",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Twilio",
+      "logo": "https://logo.clearbit.com/twilio.com",
+      "description": "Programmable communications APIs (SMS, voice, WhatsApp, email/Twilio SendGrid).",
+      "website": "https://www.twilio.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Twitter",
+      "logo": "https://logo.clearbit.com/x.com",
+      "description": "Social media platform (aka X) with APIs for tweets, users, and streams.",
+      "website": "https://x.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Vertica",
+      "logo": "https://logo.clearbit.com/vertica.com",
+      "description": "Columnar analytic database with MPP architecture and strong SQL analytics.",
+      "website": "https://www.vertica.com",
+      "category": "Data Warehousing & Analytics"
+    },
+    {
+      "name": "Vitess",
+      "logo": "https://logo.clearbit.com/vitess.io",
+      "description": "CNCF‑graduated sharding and scaling layer for MySQL; powers many serverless MySQL services.",
+      "website": "https://vitess.io",
+      "category": "Databases"
+    },
+    {
+      "name": "Weaviate",
+      "logo": "https://logo.clearbit.com/weaviate.io",
+      "description": "Open‑source vector database with hybrid search, modules, and cloud service.",
+      "website": "https://weaviate.io",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Webz",
+      "logo": "https://logo.clearbit.com/webz.io",
+      "description": "Webz.io web data APIs for open/deep/dark web content and historical archives.",
+      "website": "https://webz.io",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "WhatsApp",
+      "logo": "https://logo.clearbit.com/whatsapp.com",
+      "description": "Messaging app/platform with Business API for notifications and conversations.",
+      "website": "https://www.whatsapp.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Writer",
+      "logo": "https://logo.clearbit.com/writer.com",
+      "description": "Enterprise‑grade AI writing and knowledge assistant with guardrails and style controls.",
+      "website": "https://writer.com",
+      "category": "AI/ML/LLM"
+    },
+    {
+      "name": "Xata",
+      "logo": "https://logo.clearbit.com/xata.io",
+      "description": "Serverless data platform (Postgres + search) with TypeScript SDKs and branching.",
+      "website": "https://xata.io",
+      "category": "Databases"
+    },
+    {
+      "name": "YouTube",
+      "logo": "https://logo.clearbit.com/youtube.com",
+      "description": "Video platform with Data/Analytics APIs for search, uploads, and reporting.",
+      "website": "https://www.youtube.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "YugabyteDB",
+      "logo": "https://logo.clearbit.com/yugabyte.com",
+      "description": "Distributed, PostgreSQL‑compatible SQL database for global scale and resilience.",
+      "website": "https://www.yugabyte.com",
+      "category": "Databases"
+    },
+    {
+      "name": "Zendesk",
+      "logo": "https://logo.clearbit.com/zendesk.com",
+      "description": "Customer service/ticketing platform with help center and omnichannel support.",
+      "website": "https://www.zendesk.com",
+      "category": "Business Solutions"
+    },
+    {
+      "name": "ZipCodeBase",
+      "logo": "https://logo.clearbit.com/zipcodebase.com",
+      "description": "ZIP/postal code data API for lookups, validation, and geolocation.",
+      "website": "https://zipcodebase.com",
+      "category": "APIS & Data Services"
+    },
+    {
+      "name": "Zotero",
+      "logo": "https://logo.clearbit.com/zotero.org",
+      "description": "Open‑source reference manager for researchers with web connectors and cloud sync.",
+      "website": "https://www.zotero.org",
+      "category": "Productivity & Collaboration"
+    }
+  ]
+}
